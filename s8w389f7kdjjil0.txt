@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Aminium</title>
+<style nonce="VY15Fcog9d5GIlpJ9cYbkA==">
+:root{--bg:#f1f4f8;--sf:#fff;--sf2:#f7f9fb;--ink:#12203a;--mute:#5d6a7d;--line:#dce2ea;--tq:#0b7f72;--onp:#fff;--tq2:#e1f3f0;--bad:#b3261e;--bad2:#fbe8e6;--warn:#8f5600;--warn2:#fcf0da;--r:14px}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1526;--sf:#152038;--sf2:#1a2744;--ink:#e8edf6;--mute:#9aa8bf;--line:#26345a;--tq:#37c9b5;--onp:#06231f;--tq2:#12342f;--bad:#ff8f84;--bad2:#3b1f1d;--warn:#f0b24c;--warn2:#3a2d12}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.8 Vazirmatn,'Segoe UI',Tahoma,sans-serif;padding-bottom:90px}
+main{max-width:940px;margin:0 auto;padding:18px 16px}h1{font-size:22px;margin:0;letter-spacing:0}h2{font-size:17px;margin:0 0 6px}h3{font-size:16px;margin:0}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:16px}.brand{display:flex;align-items:center;gap:10px}
+.mark{width:34px;height:34px;border-radius:10px;background:var(--tq);position:relative}.mark:after{content:'';position:absolute;inset:9px;border:3px solid var(--onp);border-radius:50%}
+.chips,.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}.tile{background:var(--sf);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}.tile b{display:block;font-size:22px;line-height:1.3}.tile span{color:var(--mute);font-size:13px}
+.tabs{position:fixed;z-index:5;right:0;left:0;bottom:0;display:flex;gap:4px;background:var(--sf);border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px))}
+.tabs button{flex:1;border:0;background:none;border-radius:10px;padding:9px 4px;color:var(--mute);font-weight:600}.tabs button.p{background:var(--tq2);color:var(--tq)}
+.card{background:var(--sf);border:1px solid var(--line);border-radius:var(--r);padding:18px;margin-bottom:14px}.hint,.mute{color:var(--mute);font-size:13px;margin:0 0 12px}.note{color:var(--warn);background:var(--warn2);border-radius:10px;padding:8px 12px;font-size:13px;margin:0 0 12px}.note:empty{display:none}
+input,select,textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font:inherit;background:var(--sf2);color:var(--ink)}
+textarea{min-height:84px;direction:ltr;resize:vertical}input.l,select.l{direction:ltr}input[type=checkbox]{width:18px;height:18px;margin:0 0 0 8px;accent-color:var(--tq);vertical-align:middle}
+label{display:block;font-size:13px;color:var(--mute);font-weight:600}label input,label select,label textarea{margin-top:5px;font-weight:400}label.chk{display:flex;align-items:center;background:var(--sf2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--ink)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.al{align-items:end}.gap{margin-top:12px}
+button,a.btn{font:inherit;font-weight:600;border:1px solid var(--line);background:var(--sf);border-radius:10px;padding:8px 14px;cursor:pointer;color:var(--ink);text-decoration:none;display:inline-block}button:hover,a.btn:hover{border-color:var(--tq)}
+button.p{background:var(--tq);border-color:var(--tq);color:var(--onp)}button.d{color:var(--bad);border-color:transparent;background:var(--bad2)}button:disabled{opacity:.55;cursor:default}:focus-visible{outline:2px solid var(--tq);outline-offset:2px}
+.b{display:inline-block;padding:1px 10px;border-radius:999px;font-size:12px;font-weight:700}.ok{background:var(--tq2);color:var(--tq)}.off{background:var(--sf2);color:var(--mute);border:1px solid var(--line)}.ex{background:var(--warn2);color:var(--warn)}.no{background:var(--bad2);color:var(--bad)}
+.msg{min-height:22px;color:var(--bad);margin:8px 0 0}.msg.g{color:var(--tq)}.ltr{direction:ltr;text-align:left}
+.full{width:100%}[hidden]{display:none!important}.mb{margin-bottom:12px}.u{background:var(--sf);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;margin-bottom:10px;display:grid;grid-template-columns:1.2fr 1.6fr auto;gap:8px 16px;align-items:center}
+.uname{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-weight:700}.umeta{color:var(--mute);font-size:13px}.bar{height:7px;background:var(--line);border-radius:4px;margin-top:6px}.bar>i{display:block;height:7px;border-radius:4px;background:var(--tq)}.bar.hot>i{background:var(--bad)}
+.uact{display:flex;gap:6px;align-items:center}.more{position:relative}.more>summary{list-style:none;cursor:pointer;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-weight:600;background:var(--sf)}.more>summary::-webkit-details-marker{display:none}
+.menu{position:absolute;left:0;top:calc(100% + 6px);z-index:4;min-width:190px;background:var(--sf);border:1px solid var(--line);border-radius:12px;padding:6px;display:grid;gap:2px;box-shadow:0 8px 24px #0003}.menu button{border:0;text-align:right;background:none;width:100%}.menu button:hover{background:var(--sf2)}.menu hr{border:0;border-top:1px solid var(--line);margin:4px 0;width:100%}
+.empty{text-align:center;color:var(--mute);padding:30px 10px;border:1px dashed var(--line);border-radius:var(--r)}
+details.adv>summary,details.adv2>summary,details.bulk>summary{cursor:pointer;font-weight:700;color:var(--tq);margin:4px 0}details.adv2,details.bulk{margin-top:12px}details.adv[open]>summary{margin-bottom:12px}
+.ihead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}.tag{direction:ltr;color:var(--mute);font-size:12px}
+.pc{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.pc button{padding:3px 12px;font-size:13px;direction:ltr;border-radius:999px}
+.mr{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--sf2);border:1px solid var(--line);border-radius:var(--r);padding:10px 14px;margin-bottom:8px}.mr .ltr{word-break:break-all;font-weight:700}.mr .row{margin:0}
+.scan{margin:12px 0}.scan button.p{width:100%;padding:11px}.scan pre{direction:ltr;text-align:left;background:var(--sf2);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0;max-height:200px;overflow:auto;font-size:12px}
+.row.save{justify-content:space-between;margin-top:14px}.tw{overflow-x:auto}table{width:100%;border-collapse:collapse}th{text-align:right;color:var(--mute);font-weight:600;font-size:13px}td,th{padding:8px;border-bottom:1px solid var(--line)}
+svg.chart{width:100%;height:auto;direction:ltr}.bu{fill:var(--tq)}.ax{fill:var(--mute);font-size:10px}
+#qrm{position:fixed;inset:0;z-index:8;background:#000a;display:flex;align-items:center;justify-content:center;padding:16px}.qrb{background:var(--sf);border:1px solid var(--line);border-radius:var(--r);padding:18px;max-width:360px;width:100%;text-align:center;display:grid;gap:10px}.qrb canvas{width:100%;max-width:300px;height:auto;margin:0 auto;border-radius:8px;background:#fff;image-rendering:pixelated}.qrb input{text-align:left}
+#login{max-width:360px;margin:12vh auto}#toast{position:fixed;z-index:9;left:50%;bottom:92px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 18px;border-radius:999px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s}#toast.on{opacity:1}
+@media(min-width:760px){.tabs{position:static;border:1px solid var(--line);border-radius:999px;padding:4px;margin-bottom:16px}.tabs button{border-radius:999px;padding:8px}body{padding-bottom:30px}#toast{bottom:30px}}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}.u{grid-template-columns:1fr}.menu{left:auto;right:0}}
+@media(prefers-reduced-motion:reduce){#toast{transition:none}}
+
+:root{color-scheme:light;--bg:#eef2f9;--sf:#fff;--sf2:#f4f6fc;--ink:#14204a;--mute:#5b668a;--line:#dde3f1;--tq:#0a7d78;--tq2:#dcf4f1;--onp:#fff;--nav:#152466;--r:20px}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0c1230;--sf:#151d45;--sf2:#1c2657;--ink:#eaeefc;--mute:#9ca8d3;--line:#2a356c;--tq:#3fd6c6;--tq2:#123f4a;--onp:#04201d;--nav:#111a4a;--bad:#ff8f84;--bad2:#43202c;--warn:#f0b24c;--warn2:#3d3020}}
+body{font-family:Vazirmatn,system-ui,'Segoe UI',Tahoma,sans-serif}
+.card,.tile,.u{border:0;box-shadow:0 2px 4px #14204a0a,0 12px 32px #14204a12}
+.card{padding:22px}h2{font-size:18px;font-weight:800}
+button,a.btn,input,select,textarea{border-radius:12px}button{min-height:40px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--tq);outline-offset:1px}
+.tile b{font-size:30px;font-weight:800}
+.route{display:flex;align-items:center;gap:8px;background:var(--nav);color:#fff;border-radius:var(--r);padding:18px 20px;margin-bottom:16px;font-weight:700;font-size:13px;overflow-x:auto;white-space:nowrap}
+.route i{flex:1;min-width:18px;border-top:2px dashed #4fe0cf}.route #rx{background:#4fe0cf;color:#08203a;padding:2px 12px;border-radius:99px}
+label.chk{min-height:48px;gap:4px}label.chk small{margin-inline-start:auto;direction:ltr}
+.tabs{background:var(--nav);border:0;overflow-x:auto}.tabs button,.tabs button:hover{color:#c5cdf5;border:0;white-space:nowrap}.tabs button.p{background:#4fe0cf;color:#08203a}
+@media(min-width:760px){.tabs{border:0;border-radius:16px;padding:6px}.tabs button{border-radius:11px}}
+@media(min-width:1100px){body{padding-right:232px}.tabs{position:fixed;top:0;bottom:0;right:0;left:auto;width:232px;flex-direction:column;justify-content:flex-start;border-radius:0;margin:0;padding:88px 14px}.tabs button{flex:0;text-align:right;padding:12px 16px}}
+
+:root{color-scheme:dark;--bg:#0b0a1f;--sf:#17153a;--sf2:#201d4d;--ink:#f1efff;--mute:#a9a4d6;--line:#322e6b;--tq:#8b7bff;--tq2:#2b2566;--onp:#fff;--nav:#131132;--bad:#ff8a9a;--bad2:#451d33;--warn:#ffc46b;--warn2:#3f2f20}
+body{background:radial-gradient(900px 500px at 90% -5%,#5b3df555,transparent),radial-gradient(700px 500px at 0% 100%,#00c2a82e,transparent),var(--bg);background-attachment:fixed}
+.card,.tile,.u{background:linear-gradient(160deg,#1c1946,#141232);border:1px solid var(--line)}
+button.p,.tabs button.p{background:linear-gradient(120deg,#6d5bff,#c44bd9);color:#fff;border:0}
+.tile b{background:linear-gradient(90deg,#fff,#5ff0d6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.route{background:#17153a;border:1px solid var(--line)}
+#b_home:before{content:'🏠 '}#b_users:before{content:'👥 '}#b_cfg:before{content:'🔗 '}#b_net:before{content:'🛡 '}#b_isp:before{content:'📡 '}#b_settings:before{content:'⚙️ '}#b_status:before{content:'📈 '}#b_reports:before{content:'🧾 '}
+.hero{display:flex;gap:24px;align-items:center;flex-wrap:wrap;background:linear-gradient(120deg,#3b2bb8,#7a2f9e 60%,#0f7f86);border-radius:24px;padding:24px;margin-bottom:14px}
+.ring{--p:0;width:128px;height:128px;border-radius:50%;background:conic-gradient(#5ff0d6 calc(var(--p)*1%),#ffffff26 0);display:grid;place-items:center;flex:none}
+.ring b{width:102px;height:102px;border-radius:50%;background:#1b1650;display:grid;place-items:center;font-size:24px}
+.hero h2{font-size:22px}.hero p{margin:0 0 12px;color:#e4e0ff}
+.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:14px}.acts button{min-height:64px;background:var(--sf2)}
+
+:root{--n1:#00f0ff;--n2:#ff2bd6;--n3:#b6ff3b;--bg:#05060f;--sf:#0b0f24;--sf2:#111836;--ink:#e9f6ff;--mute:#8fa3c9;--line:#1b2a5c;--tq:#00f0ff;--onp:#031018;--nav:#070a1c}
+body{background:radial-gradient(circle at 1px 1px,#00f0ff66 1.6px,transparent 2.4px) 0 0/48px 48px,linear-gradient(#00f0ff12 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,#00f0ff12 1px,transparent 1px) 0 0/48px 48px,radial-gradient(700px 420px at 100% 0,#ff2bd633,transparent),radial-gradient(800px 500px at 0 100%,#00f0ff26,transparent),var(--bg);background-attachment:fixed}
+.card,.tile,.u{background:linear-gradient(160deg,#0d1330ee,#070a1cee);border:1px solid #00f0ff55;box-shadow:0 0 0 1px #00f0ff10,0 0 22px #00f0ff22,inset 0 0 28px #00f0ff0d;backdrop-filter:blur(6px)}
+.card:hover,.u:hover{border-color:var(--n2);box-shadow:0 0 26px #ff2bd644,inset 0 0 28px #ff2bd60d}
+h2{color:var(--n1);text-shadow:0 0 14px #00f0ff88;letter-spacing:.3px}
+button,input,select,textarea{border:1px solid #00f0ff44;background:#0a1030;color:var(--ink)}
+button:hover{border-color:var(--n1);box-shadow:0 0 14px #00f0ff66;color:#fff}
+button.p,.tabs button.p{background:linear-gradient(120deg,#00f0ff,#7a5cff 55%,#ff2bd6);color:#03030c;font-weight:800;border:0;box-shadow:0 0 20px #00f0ff77}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--n1);box-shadow:0 0 0 3px #00f0ff33,0 0 16px #00f0ff55}
+.tile b{background:linear-gradient(90deg,#00f0ff,#b6ff3b);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 8px #00f0ff88)}
+.tabs{background:#050818ee;border:1px solid #00f0ff44;box-shadow:0 0 24px #00f0ff22}.tabs button{border:0;background:transparent;color:#9fb6e6}.tabs button:hover{color:var(--n1)}
+.route{background:#070a1c;border:1px solid #00f0ff66;box-shadow:0 0 24px #00f0ff33}.route i{border-top:2px dashed var(--n2);filter:drop-shadow(0 0 4px var(--n2))}.route #rx{background:var(--n3);color:#061200;box-shadow:0 0 14px #b6ff3b99}
+.hero{background:linear-gradient(120deg,#0a1a4a,#3a0f5e 55%,#04343c);border:1px solid #00f0ff77;box-shadow:0 0 34px #00f0ff44,0 0 60px #ff2bd622}
+.ring{background:conic-gradient(var(--n3) calc(var(--p)*1%),#ffffff1f 0);box-shadow:0 0 26px #b6ff3b66}.ring b{background:#050818;color:var(--n3);text-shadow:0 0 12px var(--n3)}
+.acts button{background:#0a1030;border-color:#00f0ff55}.acts button:hover{border-color:var(--n2);box-shadow:0 0 18px #ff2bd677}
+.ok,.g{color:var(--n3);text-shadow:0 0 8px #b6ff3b77}.no,.bad{color:#ff5c8a}
+@keyframes pulse{50%{box-shadow:0 0 34px #00f0ff77,0 0 52px #ff2bd633}}.hero{animation:pulse 4s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.hero{animation:none}}
+#doctor .r{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,.12)}
+#doctor .r i{width:10px;height:10px;border-radius:50%;background:#64748b;flex:none}
+#doctor .r.ok i{background:#22c55e;box-shadow:0 0 10px #22c55e}#doctor .r.bad i{background:#ef4444;box-shadow:0 0 10px #ef4444}
+#doctor .v{margin-top:12px;padding:12px;border-radius:12px;background:rgba(59,130,246,.15)}
+</style></head><body><main>
+<div id="login" class="card" hidden><h2>ورود به پنل</h2><p class="hint">رمز مدیر را وارد کن.</p><label>رمز عبور<input id="pw" type="password" class="l" autocomplete="current-password"></label>
+<p class="msg" id="lmsg"></p><button class="p full" id="lbtn">ورود</button></div>
+<div id="app" hidden>
+<div class="top"><div class="brand"><span class="mark"></span><h1>Aminium</h1></div><div class="row"><div class="chips" id="chips"></div><button id="logout">خروج</button></div></div>
+<div class="route"><span>کاربر</span><i></i><span>Cloudflare</span><i></i><span id="rx">مستقیم</span><i></i><span>سایت مقصد</span></div>
+<div class="stats"><div class="tile"><b id="st_total">۰</b><span>کل کاربران</span></div><div class="tile"><b id="st_on">۰</b><span>فعال</span></div><div class="tile"><b id="st_off">۰</b><span>منقضی یا غیرفعال</span></div><div class="tile"><b id="st_used" class="ltr">0 B</b><span>مصرف کل</span></div></div>
+<div class="tabs"><button id="b_home">داشبورد</button><button id="b_users">کاربران</button><button id="b_cfg">کانفیگ‌ها</button><button id="b_net">ضدفیلتر</button><button id="b_isp">اپراتورها</button><button id="b_settings">تنظیمات</button><button id="b_status">وضعیت</button><button id="b_reports">گزارش</button></div>
+
+<section id="t_cfg" hidden><div class="card"><h2>کانفیگ‌ها</h2><div class="grid al"><label>کاربر<select id="cu"></select></label><label>پروتکل<select id="cp"><option value="">همه</option><option value="vless:">VLESS</option><option value="trojan:">Trojan</option></select></label><button type="button" class="p" id="call">کپی همه</button></div><p class="hint gap" id="cn"></p></div><div id="cl"></div></section>
+<section id="t_home" hidden>
+<div class="hero"><div class="ring" id="ring"><b id="rp">—</b></div><div><h2>مصرف امروز Cloudflare</h2><p id="rt">در حال دریافت…</p><button type="button" id="hcopy">کپی لینک اولین کاربر فعال</button></div></div>
+<div class="acts"><button type="button" data-go="users">➕ کاربر جدید</button><button type="button" data-go="cfg">🔗 کانفیگ‌ها</button><button type="button" data-go="settings">🔎 آی‌پی تمیز و رله</button><button type="button" data-go="status">⚡ تست پینگ</button></div>
+<div class="card"><h2>حالت اتصال</h2><p class="hint">تنظیم Fragment را با یک کلیک عوض کن؛ بعد اشتراک را در برنامه به‌روز کن.</p><div class="row"><button type="button" data-pre="100-200,1-1">متعادل</button><button type="button" data-pre="10-20,10-20">ضدفیلتر قوی‌تر</button><button type="button" data-pre="">بدون Fragment</button></div><p class="msg" id="pmsg"></p></div>
+<div class="card"><h2>نزدیک به پایان</h2><div id="soon"></div></div></section>
+<section id="t_users">
+<div class="card"><h2>کاربر جدید</h2><p class="hint">نام و مدت و حجم را بنویس و «افزودن» را بزن. لینک اشتراک خودکار ساخته می‌شود.</p>
+<div class="grid al"><label>نام<input id="un" placeholder="مثلاً ali"></label><label>مدت (روز، ۰ = نامحدود)<input id="ud" type="number" min="0" value="30" class="l"></label>
+<label>حجم (گیگابایت، ۰ = نامحدود)<input id="ul" type="number" min="0" step="0.5" value="0" class="l"></label><button class="p" id="uadd">افزودن</button></div>
+<details class="bulk"><summary>ساخت گروهی</summary><div class="grid al gap"><label>پیشوند نام<input id="bp" class="l" value="user"></label><label>تعداد (حداکثر ۱۰۰)<input id="bc" type="number" min="1" max="100" value="10" class="l"></label>
+<button id="badd">ساخت گروهی (با مدت و حجم بالا)</button></div><textarea id="bout" readonly class="gap" hidden></textarea></details>
+<p class="note gap" id="dbnote" hidden>D1 متصل نیست؛ محدودیت حجم و آمار مصرف غیرفعال است.</p><p class="msg" id="umsg"></p></div>
+<div class="row mb"><h2 id="utitle">کاربران</h2><input id="q" placeholder="جستجوی کاربر…" class="l"></div>
+<div id="ut"></div>
+<div class="row"><button id="prev">قبلی</button><span id="pg" class="mute"></span><button id="next">بعدی</button></div>
+</section>
+
+<section id="t_net" hidden>
+<div class="card"><h2>ضدفیلتر هوشمند <span id="apst" class="b off"></span></h2>
+<p class="hint">فقط یک بار توکن Cloudflare را وارد کن؛ بقیه خودکار است. نوع پنل (Pages، Worker یا دامنه‌ی شخصی) خودش تشخیص داده می‌شود، هاست‌های جایگزین ساخته می‌شوند، هاستی که روی شبکه‌ی اپراتورها بسته شود جایگزین می‌شود و تعداد هاست‌های سالم همیشه روی عدد هدف می‌ماند. بررسی هنگام باز کردن پنل، دریافت اشتراک توسط کاربران و (اگر Cron داشته باشی) هر ۱۵ دقیقه انجام می‌شود.</p>
+<ol id="apsteps" class="hint"></ol>
+<div class="grid al"><label class="chk"><input type="checkbox" id="apen">خلبان خودکار روشن باشد</label><label>تعداد هاست جایگزین سالم<input id="apn" type="number" min="1" max="10" class="l"></label><button class="p" id="apsave">ذخیره</button></div>
+<div class="row gap"><button id="aprun">بررسی و اجرا همین الان</button></div>
+<ul id="aplog" class="hint"></ul><p class="msg" id="apmsg"></p></div>
+<div class="card"><h2>هاست‌های جایگزین (ضدفیلتر)</h2>
+<p class="hint">فیلتر هر اسم هاست را جدا می‌بندد. اینجا چند هاست مستقل می‌سازی که همه به همین پنل و همین کاربران وصل‌اند. لینک اشتراک همه‌ی آن‌ها را داخل کانفیگ‌ها می‌گذارد؛ اگر یکی بسته شد بقیه کار می‌کنند و کاربر لینک جدید نمی‌خواهد. کاربرها با اولین به‌روزرسانی اشتراک، هاست‌های تازه را می‌گیرند.</p>
+<div class="row mb"><button class="p" id="mtest">تست دسترسی از شبکه‌ی من</button><button id="mnew">ساخت هاست جدید (خودکار)</button></div>
+<div id="mlist"></div>
+<p class="hint">تست از مرورگر خودت و روی همین اینترنتی که به آن وصلی انجام می‌شود، پس ببین روی اینترنت هر اپراتور چه نتیجه‌ای می‌دهد. هاست تازه تا یک‌دو دقیقه ممکن است باز نشود. هر هاست درخواست‌ها را دوبار می‌شمارد (آینه و اصلی)، پس سقف روزانه‌ی رایگان زودتر پر می‌شود.</p>
+
+<details class="adv2"><summary>افزودن هاست دستی (مثلاً دامنه‌ی شخصی که به همین Worker وصل است)</summary>
+<div class="grid al gap"><label>هاست<input id="mh" class="l" placeholder="sub.example.com"></label><button id="madd">افزودن</button></div></details>
+<p class="msg" id="nmsg"></p></div>
+<div class="card"><h2>آی‌پی‌های تمیز (کشف خودکار)</h2>
+<p class="hint">صفحه‌ی اشتراک کاربران هر چند ساعت یک بار چند آی‌پی کلودفلر را از روی اینترنت خود همان اپراتور تست می‌کند و نتیجه را گزارش می‌دهد. لینک اشتراک هر اپراتور، سریع‌ترین آی‌پی‌های همان اپراتور را در فیلد آدرس می‌گذارد؛ اسم هاست فقط در SNI و Host می‌ماند. آی‌پی‌ای که سه روز گزارش تازه نگیرد کنار می‌رود.</p>
+<div id="ippool"></div></div>
+<div class="card"><h2>وضعیت هاست‌ها به تفکیک اپراتور</h2>
+<p class="hint">مرورگرها از شبکه‌ی واقعی خودشان هر هاست را تست و گزارش می‌کنند (تست خودت و صفحه‌ی اشتراک کاربران). اپراتور از روی ASN تشخیص داده می‌شود؛ گزارش‌هایی که با فیلترشکن انجام شود به حساب شبکه‌ی فیلترشکن می‌رود و اپراتور را خراب نمی‌کند. لینک اشتراک هر اپراتور، هاست‌هایی را که همان‌جا بسته دیده شده‌اند کنار می‌گذارد.</p>
+<div id="hmap"></div></div>
+<div class="card"><h2>اتصال به Cloudflare <span id="cfst" class="b off"></span></h2>
+<p class="hint">برای ساخت و حذف خودکار هاست‌ها، پنل به یک توکن API نیاز دارد. توکن فقط روی سرور خودت ذخیره می‌شود و در بکاپ و پاسخ پنل نمی‌آید. دسترسی لازم: <span class="ltr">Workers Scripts: Edit</span> و <span class="ltr">Account Settings: Read</span>.</p>
+<div id="cfform"><ol class="hint"><li><a class="btn" id="cflink" target="_blank" rel="noopener noreferrer">باز کردن صفحه‌ی ساخت توکن (دسترسی‌ها از قبل انتخاب شده)</a> و «Create Token» را بزن</li><li>توکن را اینجا بچسبان؛ بقیه‌اش خودکار است</li></ol>
+<div class="grid al"><label>توکن API<input id="cftoken" type="password" class="l" autocomplete="off"></label><button class="p" id="cfgo">اتصال و راه‌اندازی خودکار</button></div>
+<details class="adv2"><summary>پیشرفته: فقط اگر تشخیص خودکار جواب نداد</summary><div class="grid gap"><label>نام Worker اصلی (اختیاری)<input id="cfmain" class="l" placeholder="my-worker"></label></div></details></div>
+<div id="cfdc" hidden class="row gap"><button id="cfck">بررسی دسترسی‌ها</button><button class="d" id="cfdis">قطع اتصال</button></div>
+<ul id="cfchecks" class="hint"></ul><p class="msg" id="cfmsg"></p></div>
+</section>
+
+<section id="t_isp" hidden><div class="card"><h2>اپراتورها</h2>
+<p class="hint">برای هر اپراتور آی‌پی تمیز و پورت جدا بگذار. لینک اشتراک خودش تشخیص می‌دهد کاربر از کدام اپراتور وصل است. فیلد خالی یعنی تنظیمات کلی.</p>
+<p class="note" id="netnote"></p></div>
+<div id="ispList"></div><div class="row save"><button id="ispAdd">اپراتور جدید</button><button class="p" id="ispSave">ذخیره اپراتورها</button></div><p class="msg" id="imsg"></p>
+<p class="hint">تست دستی: به انتهای لینک اشتراک <span class="ltr">?isp=NAME</span> اضافه کن.</p></section>
+
+<section id="t_settings" hidden>
+<div class="card"><h2>رله‌ی اروپایی</h2><p class="hint">فقط برای سایت‌های پشت Cloudflare که Worker مستقیم به آن‌ها نمی‌رسد. این رله‌ها عمومی‌اند و متعلق به شخص ثالث؛ مقصد اتصال را می‌بینند.</p><div class="grid"><label class="chk"><input type="checkbox" data-r="DE">🇩🇪 آلمان <small id="r_DE"></small></label><label class="chk"><input type="checkbox" data-r="NL">🇳🇱 هلند <small id="r_NL"></small></label><label class="chk"><input type="checkbox" data-r="FI">🇫🇮 فنلاند <small id="r_FI"></small></label><label class="chk"><input type="checkbox" data-r="SE">🇸🇪 سوئد <small id="r_SE"></small></label><label class="chk"><input type="checkbox" data-r="GB">🇬🇧 بریتانیا <small id="r_GB"></small></label></div><div class="row gap"><button type="button" data-t="DE">آی‌پی‌های 🇩🇪 آلمان</button><button type="button" data-t="NL">آی‌پی‌های 🇳🇱 هلند</button><button type="button" data-t="FI">آی‌پی‌های 🇫🇮 فنلاند</button><button type="button" data-t="SE">آی‌پی‌های 🇸🇪 سوئد</button><button type="button" data-t="GB">آی‌پی‌های 🇬🇧 بریتانیا</button></div><p class="hint gap" id="rst"></p><div id="rlist"></div><button type="button" class="p full" id="ruse" hidden>ذخیره‌ی آی‌پی‌های انتخابی</button></div>
+<div class="card"><h2>پورت و آی‌پی تمیز</h2><p class="hint">این‌ها برای همه‌ی اپراتورها استفاده می‌شود، مگر اینکه اپراتور تنظیم جدا داشته باشد.</p>
+<label>پورت‌ها (با کاما)<input id="s_ports" class="l"></label><div id="portsGlobal"></div>
+<label class="gap">آی‌پی یا دامنه‌ی تمیز (هر خط یکی)<textarea id="s_cleanAddrs"></textarea></label><div id="scanGlobal"></div></div>
+<div class="card"><h2>پروتکل</h2><div class="grid"><label class="chk"><input type="checkbox" id="s_vless">VLESS</label><label class="chk"><input type="checkbox" id="s_trojan">Trojan</label><label class="chk"><input type="checkbox" id="f_enabled">Fragment (فرمت xray)</label><label class="chk"><input type="checkbox" id="s_bypassIran">سایت‌های ایرانی مستقیم (.ir)</label></div></div>
+<div class="card"><h2>بدون TLS</h2><p class="hint">علاوه بر لینک‌های معمولی (TLS)، لینک‌هایی با <span class="ltr">security=none</span> هم ساخته شود؛ روی پورت‌های HTTP (غیر-۴۴۳) کلودفلر. دست‌کاری/اثرانگشت TLS در کار نیست و دست‌زدن سریع‌تر است، اما همین لایه رمزنگاری نمی‌شود (HTTPS خود سایت مقصد دست‌نخورده می‌ماند). توجه: REALITY روی این پنل قابل‌استفاده نیست — REALITY نیازمند دست‌زدن مستقیم TLS توسط خودِ سرور است، در حالی‌که این پنل پشت TLS خودِ Cloudflare و با WebSocket کار می‌کند؛ از نظر معماری سازگار نیست.</p><div class="grid"><label class="chk"><input type="checkbox" id="s_plainWs">فعال‌سازی لینک بدون TLS</label><label>پورت‌های بدون TLS (با کاما)<input id="s_plainPorts" class="l"></label></div></div>
+<details class="card adv"><summary>تنظیمات پیشرفته</summary><div class="grid">
+<label>مسیر WebSocket<input id="s_wsPath" class="l"></label><label>نام نمایشی لینک‌ها<input id="s_remark" class="l"></label>
+<label>حداکثر تعداد لینک<input id="s_maxLinks" type="number" class="l"></label><label>Fingerprint<select id="s_fingerprint" class="l"></select></label>
+<label>ALPN<input id="s_alpn" class="l"></label><label>DoH (برای DNS)<input id="s_dohUrl" class="l"></label>
+<label>سایت پوششی (https، اختیاری)<input id="s_decoyUrl" class="l"></label><label>پورت‌های مسدود (ضد سوءاستفاده)<input id="s_blockedPorts" class="l"></label>
+<label>حداکثر اتصال هم‌زمان هر کاربر<input id="s_maxConnPerUser" type="number" class="l"></label><label>سخت‌گیری مسیر WS (ضد پروب)<select id="s_pathMode" class="l"></select></label><label>Fragment length<input id="f_length" class="l"></label><label>Fragment interval<input id="f_interval" class="l"></label><label>Fragment packets<select id="f_packets" class="l"><option value="tlshello">tlshello</option><option value="1-1">1-1</option><option value="1-3">1-3</option></select></label><label>چرخش آی‌پی تمیز (دقیقه، ۰ = خاموش)<input id="s_ipRotateMin" type="number" class="l"></label><label>SNI سفارشی (اختیاری، ریسکی)<input id="s_customSni" class="l"></label></div>
+<label class="gap">Proxy IP ها (برای مقصدهای پشت کلودفلر، هر خط یکی)<textarea id="s_proxyIPs"></textarea></label></details>
+<div class="row save"><p class="msg" id="smsg"></p><button class="p" id="ssave">ذخیره تنظیمات</button></div></section>
+
+<section id="t_status" hidden>
+<div class="card"><h2>مصرف درخواست Cloudflare</h2><p class="hint">سقف رایگان ۱۰۰ هزار درخواست در روز است؛ با رسیدن به سقف، Worker تا ساعت ۰۰:۰۰ UTC از کار می‌افتد. برای نمایش، توکن متصل‌شده در تب «ضدفیلتر» باید دسترسی Account Analytics: Read داشته باشد.</p>
+<div id="qbox"></div><div class="row save"><button id="qgo">بروزرسانی</button></div></div>
+<div class="card"><h2>تست پینگ</h2><div class="grid"><div><div class="umeta">شما ← Cloudflare</div><b id="pin" class="ltr">—</b><div class="hint ltr" id="pind"></div><div class="hint" id="pcolo"></div></div>
+<div><div class="umeta">Cloudflare ← اینترنت</div><div class="tw"><table><tbody id="pout"></tbody></table></div></div></div>
+<div class="row save"><button class="p" id="pgo">شروع تست</button><span class="hint" id="pst"></span></div></div>
+</section>
+<section id="t_reports" hidden>
+<div class="card"><h2>مصرف ۱۴ روز اخیر</h2><div id="chart"></div><p class="hint" id="chartnote"></p></div>
+<div class="card"><h2>پشتیبان‌گیری</h2><p class="hint">فایل بکاپ شامل توکن و رمز کاربران است؛ جای امن نگه دارش.</p>
+<div class="row"><a class="btn" id="bk" download="aminium-backup.json">دانلود بکاپ</a><input type="file" id="rf" accept="application/json" class="l"><button id="rbtn">بازیابی از فایل</button></div><p class="msg" id="rmsg"></p></div>
+<div class="card"><h2>ربات تلگرام</h2><p class="hint" id="tgst"></p><button id="tgbtn">ثبت webhook</button><p class="msg" id="tmsg"></p></div>
+<div class="card"><h2>گزارش فعالیت</h2><div class="tw"><table><thead><tr><th>زمان</th><th>منبع</th><th>عملیات</th><th>جزئیات</th></tr></thead><tbody id="at"></tbody></table></div></div>
+</section>
+</div></main><div id="qrm" hidden><div class="qrb"><h3 id="qrt"></h3><label>نوع لینک<select id="qrf"><option value="">اشتراک عمومی (v2ray / base64)</option><option value="?format=clash">Clash</option><option value="?format=singbox">sing-box</option><option value="?format=xray">xray + فرگمنت</option></select></label><canvas id="qrc" width="300" height="300"></canvas><input id="qrl" class="l" readonly><div class="row"><button class="p" id="qrcp">کپی لینک</button><button id="qrdl">دانلود PNG</button><button id="qrx">بستن</button></div></div></div><div id="toast" role="status"></div>
+<script nonce="VY15Fcog9d5GIlpJ9cYbkA==">
+var API='/mbln3g9w6i/api',$=function(i){return document.getElementById(i)},S=null,U=[],PG=0,PS=25,Q='',CUR='';
+function api(m,p,b){return fetch(API+p,{method:m,headers:{'content-type':'application/json'},body:b?JSON.stringify(b):undefined}).then(function(r){return r.json().then(function(j){return{s:r.status,j:j}})})}
+function el(t,a,k){var e=document.createElement(t);for(var x in (a||{}))e[x]=a[x];(k||[]).forEach(function(c){e.append(c)});return e}
+function msg(id,t,g){var m=$(id);m.textContent=t||'';m.className='msg'+(g?' g':'');if(g&&t)toast(t)}
+var TT;function toast(t){var e=$('toast');e.textContent=t;e.className='on';clearTimeout(TT);TT=setTimeout(function(){e.className=''},1800)}
+function jd(ms){return ms?new Date(ms).toLocaleDateString('fa-IR'):'نامحدود'}
+function sz(n){n=n||0;var u=['B','KB','MB','GB','TB'],i=0;while(n>=1024&&i<4){n/=1024;i++}return (i?n.toFixed(2):n)+' '+u[i]}
+function chip(t,c){return el('span',{className:'b '+c,textContent:t})}
+var CL=[];
+function cfgShow(){var p=$('cp').value,box=$('cl'),l=CL.filter(function(x){return x.indexOf(p)===0});box.textContent='';$('cn').textContent=l.length+' کانفیگ';
+ l.forEach(function(x){var b=el('button',{type:'button',textContent:'کپی'});b.onclick=function(){copy(x)};
+  box.append(el('div',{className:'mr'},[el('span',{className:'ltr',textContent:decodeURIComponent(x.split('#')[1]||'')}),b]))})}
+function cfgLoad(){var t=$('cu').value;CL=[];cfgShow();if(!t)return;fetch('/sub/'+t+'?format=base64').then(function(r){return r.text()}).then(function(b){CL=atob(b).split('\n').filter(Boolean);cfgShow()}).catch(function(){$('cn').textContent='دریافت کانفیگ ناموفق بود.'})}
+function cfgUsers(){var s=$('cu');s.textContent='';U.forEach(function(u){s.append(el('option',{value:u.token,textContent:u.name}))});cfgLoad()}
+$('cu').onchange=cfgLoad;$('cp').onchange=cfgShow;$('call').onclick=function(){var p=$('cp').value;copy(CL.filter(function(x){return x.indexOf(p)===0}).join('\n'))};
+function live(u){return u.enabled!==false&&(!u.expire||u.expire>Date.now())&&(!u.limit||u.used.up+u.used.down<u.limit)}
+function dashRender(){var box=$('soon'),l=U.filter(function(u){return u.enabled!==false&&((u.expire&&u.expire-Date.now()<3*864e5)||(u.limit&&(u.used.up+u.used.down)/u.limit>0.8))});box.textContent='';
+ if(!l.length)box.append(el('p',{className:'mute',textContent:'کاربری رو به پایان نیست.'}));
+ l.forEach(function(u){var b=el('button',{type:'button',textContent:'تمدید ۳۰ روز از امروز'});b.onclick=function(){b.disabled=true;api('PUT','/users/'+u.id,{days:30}).then(load)};
+  box.append(el('div',{className:'mr'},[el('span',{textContent:u.name+' — '+jd(u.expire)+' — '+sz(u.used.up+u.used.down)}),b]))});
+ api('GET','/quota').then(function(r){var q=r.j||{};if(!q.limit){$('rt').textContent=q.error||'برای دیدن مصرف، توکن Cloudflare را در تب ضدفیلتر وصل کن.';return}
+  var p=Math.min(100,Math.round(q.today/q.limit*100));$('ring').style.setProperty('--p',p);$('rp').textContent=p+'٪';$('rt').textContent=q.today.toLocaleString('fa-IR')+' از '+q.limit.toLocaleString('fa-IR')+' درخواست'})}
+$('hcopy').onclick=function(){var u=U.filter(live)[0];if(u)copy(location.origin+'/sub/'+u.token);else toast('کاربر فعالی نیست')};
+document.querySelectorAll('[data-go]').forEach(function(b){b.onclick=function(){tab(b.getAttribute('data-go'))}});
+document.querySelectorAll('[data-pre]').forEach(function(b){b.onclick=function(){var v=b.getAttribute('data-pre').split(','),f=v[0]?{enabled:true,length:v[0],interval:v[1],packets:'tlshello'}:{enabled:false};
+ api('POST','/settings',{fragment:f}).then(function(r){msg('pmsg',r.s===200?'ذخیره شد':r.j.error,r.s===200);if(r.s===200)load()})}});
+function tab(n){CUR=n;if(n==='cfg')cfgUsers();['home','users','cfg','net','settings','isp','status','reports'].forEach(function(t){$('t_'+t).hidden=t!==n;$('b_'+t).className=t===n?'p':''});if(n==='reports')loadReports();if(n==='status')loadQuota();if(n==='net'&&!Object.keys(PR).length)$('mtest').click()}
+['home','users','cfg','net','settings','isp','status','reports'].forEach(function(t){$('b_'+t).onclick=function(){tab(t)}});
+function load(){api('GET','/state').then(function(r){if(r.s===401){$('app').hidden=true;$('login').hidden=false;return}
+ $('login').hidden=true;$('app').hidden=false;S=r.j.settings;U=r.j.users;CFS=r.j.cf||{};HM=r.j.health||[];AP=r.j.autopilot||{};POOL=r.j.pool||[];fill();renderIsp();render();renderNet();if(!CUR)tab('home');dashRender();
+ var c=$('chips');c.textContent='';c.append(chip('v'+r.j.version,'off'),chip(r.j.kv?'KV ✓':'KV ✗',r.j.kv?'ok':'no'),chip(r.j.db?'D1 ✓':'D1 ✗',r.j.db?'ok':'ex'));
+ if(CFS.connected)api('GET','/quota').then(function(q){var x=q.j||{};if(x.limit&&x.today/x.limit>0.6)c.append(chip('درخواست امروز '+Math.round(x.today/x.limit*100)+'٪ سقف','ex'))});
+ var nn=r.j.net||{};$('netnote').textContent=nn.asn?('شبکه‌ی فعلی تو: ASN '+nn.asn+(nn.isp?' ('+nn.isp+')':' (پروفایلی ندارد)')+'. اسکن آی‌پی را از اینترنت همان اپراتور انجام بده.'):'';$('dbnote').hidden=!!r.j.db;if(!r.j.kv)msg('smsg','KV تنظیم نشده؛ تغییرات ذخیره نمی‌شوند')})}
+function picked(){return Array.prototype.filter.call(document.querySelectorAll('[data-r]'),function(c){return c.checked}).map(function(c){return c.getAttribute('data-r')})}
+function routeLabel(){var p=picked();$('rx').textContent=p.length?'رله '+p.join(' / '):'مستقیم'}
+document.querySelectorAll('[data-r]').forEach(function(c){c.onchange=routeLabel});
+function myRelays(){return $('s_proxyIPs').value.split(/[\s,]+/).filter(Boolean)}
+var RIPS=[];
+document.querySelectorAll('[data-t]').forEach(function(b){b.onclick=function(){var k=b.getAttribute('data-t'),box=$('rlist');b.disabled=true;box.textContent='';$('ruse').hidden=true;$('rst').textContent='در حال بررسی '+k+'…';
+ api('GET','/relays?c='+k).then(function(r){b.disabled=false;var l=r.j.items||[],mine=myRelays();RIPS=l.map(function(x){return x.ip});
+  $('rst').textContent=l.length?k+': '+l.filter(function(x){return x.ok}).length+' از '+l.length+' آی‌پی جواب داد. عدد کمتر بهتر است.':'آی‌پی‌ای پیدا نشد؛ دوباره امتحان کن.';
+  l.forEach(function(x,i){var c=el('input',{type:'checkbox',value:x.ip,checked:mine.indexOf(x.ip)>=0,disabled:!x.ok&&mine.indexOf(x.ip)<0});
+   box.append(el('label',{className:'chk mb'},[c,el('span',{className:'ltr',textContent:x.ip}),el('small',{textContent:x.ok?x.ms+' ms'+(i?'':' ★'):'✗'})]))});
+  $('ruse').hidden=!l.length}).catch(function(){b.disabled=false;$('rst').textContent='بررسی ناموفق بود؛ دوباره امتحان کن.'})}});
+$('ruse').onclick=function(){var keep=myRelays().filter(function(x){return RIPS.indexOf(x)<0}),on=Array.prototype.map.call($('rlist').querySelectorAll('input:checked'),function(c){return c.value});
+ $('s_proxyIPs').value=on.concat(keep).join('\n');$('ssave').click()};
+function fill(){var s=S;['wsPath','remark','ports','maxLinks','alpn','dohUrl','decoyUrl','blockedPorts','maxConnPerUser'].forEach(function(k){$('s_'+k).value=Array.isArray(s[k])?s[k].join(','):s[k]});
+ var pm=$('s_pathMode');pm.textContent='';[['auto','خودکار (بعد از ۷ روز فقط مسیرهای امضاشده)'],['on','همیشه سخت‌گیر'],['off','خاموش']].forEach(function(x){var o=el('option',{value:x[0],textContent:x[1]});if(x[0]===s.pathMode)o.selected=true;pm.append(o)});
+ var sel=$('s_fingerprint');sel.textContent='';['chrome','firefox','safari','ios','android','edge','randomized'].forEach(function(f){var o=el('option',{value:f,textContent:f});if(f===s.fingerprint)o.selected=true;sel.append(o)});
+ $('s_cleanAddrs').value=s.cleanAddrs.join('\n');$('s_proxyIPs').value=s.proxyIPs.join('\n');$('s_vless').checked=s.protocols.vless;$('s_trojan').checked=s.protocols.trojan;
+ $('f_enabled').checked=s.fragment.enabled;$('f_length').value=s.fragment.length;$('f_interval').value=s.fragment.interval;$('f_packets').value=s.fragment.packets;$('s_bypassIran').checked=s.bypassIran!==false;$('s_ipRotateMin').value=s.ipRotateMin;$('s_customSni').value=s.customSni||'';
+  document.querySelectorAll('[data-r]').forEach(function(c){c.checked=(s.proxyRegions||[]).indexOf(c.getAttribute('data-r'))>=0});routeLabel();
+  $('s_plainWs').checked=s.plainWs.enabled;$('s_plainPorts').value=(s.plainWs.ports||[]).join(',');
+ var pg=$('portsGlobal');pg.textContent='';pg.append(portChips($('s_ports')));var sg=$('scanGlobal');sg.textContent='';sg.append(scanBox($('s_cleanAddrs'),$('s_ports'),function(){$('ssave').click()}))}
+function copy(t){navigator.clipboard.writeText(t).then(function(){toast('کپی شد')},function(){toast('کپی نشد؛ دستی کپی کن')})}
+function render(){var list=U.filter(function(u){return u.name.toLowerCase().indexOf(Q)>=0}),pages=Math.max(1,Math.ceil(list.length/PS));if(PG>=pages)PG=pages-1;
+ var tot=0,on=0;U.forEach(function(u){var us=(u.used.up||0)+(u.used.down||0);tot+=us;if(u.enabled!==false&&!(u.expire&&u.expire<Date.now())&&!(u.limit&&us>=u.limit))on++});
+ $('st_total').textContent=U.length.toLocaleString('fa-IR');$('st_on').textContent=on.toLocaleString('fa-IR');$('st_off').textContent=(U.length-on).toLocaleString('fa-IR');$('st_used').textContent=sz(tot);
+ $('utitle').textContent='کاربران ('+list.length.toLocaleString('fa-IR')+')';$('pg').textContent=(PG+1)+' / '+pages;$('prev').parentNode.hidden=pages<=1;$('prev').disabled=PG<=0;$('next').disabled=PG>=pages-1;
+ var box=$('ut');box.textContent='';
+ list.slice(PG*PS,PG*PS+PS).forEach(function(u){var used=(u.used.up||0)+(u.used.down||0),ex=u.expire&&u.expire<Date.now(),over=u.limit&&used>=u.limit,on2=u.enabled!==false&&!ex&&!over,base=location.origin+'/sub/'+u.token;
+  var pct=u.limit?Math.min(100,used*100/u.limit):0,bar=el('div',{className:'bar'+(pct>=90?' hot':'')},[el('i')]);bar.firstChild.style.width=pct+'%';
+  var c1=el('div',{},[el('div',{className:'uname'},[el('span',{textContent:u.name}),chip(on2?'فعال':over?'اتمام حجم':ex?'منقضی':'غیرفعال',on2?'ok':over?'no':ex?'ex':'off')]),el('div',{className:'umeta',textContent:'انقضا: '+jd(u.expire)})]);
+  var c2=el('div',{},[el('div',{className:'umeta ltr',textContent:sz(used)+' / '+(u.limit?sz(u.limit):'∞')}),u.limit?bar:'']);
+  function mb(t,fn,cls){var b=el('button',{type:'button',textContent:t,className:cls||''});b.onclick=function(){b.closest('details').open=false;fn()};return b}
+  var menu=el('div',{className:'menu'},[mb('کپی لینک Clash',function(){copy(base+'?format=clash')}),mb('کپی لینک sing-box',function(){copy(base+'?format=singbox')}),mb('کپی لینک xray + فرگمنت',function(){copy(base+'?format=xray')}),mb('کپی صفحه‌ی کاربر',function(){copy(location.origin+'/u/'+u.token)}),el('hr'),
+   mb(u.enabled===false?'فعال‌سازی':'غیرفعال‌کردن',function(){api('PUT','/users/'+u.id,{enabled:u.enabled===false}).then(load)}),
+   mb('ریست مصرف',function(){api('PUT','/users/'+u.id,{resetUsage:true}).then(load)}),
+   mb('لینک جدید',function(){if(confirm('لینک اشتراک و رمز عوض می‌شود؛ ادامه؟'))api('PUT','/users/'+u.id,{rotate:true}).then(load)}),
+   mb('حذف کاربر',function(){if(confirm('کاربر حذف شود؟'))api('DELETE','/users/'+u.id).then(load)},'d')]);
+  var main=el('button',{type:'button',className:'p',textContent:'کپی لینک'});main.onclick=function(){copy(base)};var qb=el('button',{type:'button',textContent:'QR'});qb.onclick=function(){qrOpen(u,base)};
+  box.append(el('div',{className:'u'},[c1,c2,el('div',{className:'uact'},[main,qb,el('details',{className:'more'},[el('summary',{textContent:'بیشتر'}),menu])])]))});
+ if(!list.length)box.append(el('div',{className:'empty',textContent:U.length?'کاربری با این نام پیدا نشد.':'هنوز کاربری نداری. از فرم بالا اولین کاربر را بساز.'}))}
+$('q').oninput=function(){Q=this.value.toLowerCase();PG=0;render()};$('prev').onclick=function(){PG--;render()};$('next').onclick=function(){PG++;render()};
+/* QR encoder (byte mode, ECC M, versions 1-10) */
+function qrMake(text){
+ var ECC=[0,10,16,26,18,24,16,18,22,22,26],BLK=[0,1,1,1,2,2,4,4,4,5,5];
+ function raw(v){var r=(16*v+128)*v+64;if(v>=2){var n=Math.floor(v/7)+2;r-=(25*n-10)*n-55;if(v>=7)r-=36}return r}
+ var bytes=Array.from(new TextEncoder().encode(text)),ver,dcw;
+ for(ver=1;ver<=10;ver++){dcw=Math.floor(raw(ver)/8)-ECC[ver]*BLK[ver];if(4+(ver<10?8:16)+bytes.length*8<=dcw*8)break}
+ if(ver>10)return null;
+ var bits=[];function put(v,n){for(var i=n-1;i>=0;i--)bits.push((v>>>i)&1)}
+ put(4,4);put(bytes.length,ver<10?8:16);bytes.forEach(function(b){put(b,8)});
+ put(0,Math.min(4,dcw*8-bits.length));while(bits.length%8)bits.push(0);
+ var data=[];for(var i=0;i<bits.length;i+=8){var b=0;for(var j=0;j<8;j++)b=(b<<1)|bits[i+j];data.push(b)}
+ for(var p=0xEC;data.length<dcw;p^=0xEC^0x11)data.push(p);
+ function gm(x,y){var z=0;for(var i=7;i>=0;i--){z=(z<<1)^((z>>>7)*0x11D);z^=((y>>>i)&1)*x}return z&255}
+ var ne=ECC[ver],nb=BLK[ver],rcw=Math.floor(raw(ver)/8),ns=nb-rcw%nb,sl=Math.floor(rcw/nb);
+ var dv=[];for(i=0;i<ne;i++)dv.push(0);dv[ne-1]=1;var root=1;
+ for(i=0;i<ne;i++){for(j=0;j<ne;j++){dv[j]=gm(dv[j],root);if(j+1<ne)dv[j]^=dv[j+1]}root=gm(root,2)}
+ var blocks=[],k=0;
+ for(i=0;i<nb;i++){var dat=data.slice(k,k+sl-ne+(i<ns?0:1));k+=dat.length;var rem=[];for(j=0;j<ne;j++)rem.push(0);
+  dat.forEach(function(x){var f=x^rem.shift();rem.push(0);dv.forEach(function(c,t){rem[t]^=gm(c,f)})});
+  if(i<ns)dat.push(0);blocks.push(dat.concat(rem))}
+ var cw=[];for(i=0;i<blocks[0].length;i++)blocks.forEach(function(bl,j){if(i!=sl-ne||j>=ns)cw.push(bl[i])});
+ var N=ver*4+17,M=[],F=[];for(i=0;i<N;i++){M.push([]);F.push([]);for(j=0;j<N;j++){M[i].push(false);F[i].push(false)}}
+ function set(x,y,d){M[y][x]=!!d;F[y][x]=true}
+ for(i=0;i<N;i++){set(6,i,i%2==0);set(i,6,i%2==0)}
+ function finder(x,y){for(var dy=-4;dy<=4;dy++)for(var dx=-4;dx<=4;dx++){var d=Math.max(Math.abs(dx),Math.abs(dy)),xx=x+dx,yy=y+dy;if(xx>=0&&xx<N&&yy>=0&&yy<N)set(xx,yy,d!=2&&d!=4)}}
+ finder(3,3);finder(N-4,3);finder(3,N-4);
+ var ap=[];if(ver>1){var na=Math.floor(ver/7)+2,st=Math.ceil((ver*4+4)/(na*2-2))*2;ap=[6];for(var q=N-7;ap.length<na;q-=st)ap.splice(1,0,q)}
+ ap.forEach(function(ay,a){ap.forEach(function(ax,b){if((a==0&&b==0)||(a==0&&b==ap.length-1)||(a==ap.length-1&&b==0))return;
+  for(var dy=-2;dy<=2;dy++)for(var dx=-2;dx<=2;dx++)set(ax+dx,ay+dy,Math.max(Math.abs(dx),Math.abs(dy))!=1)})});
+ function fmt(m){var d=m,r=d;for(var t=0;t<10;t++)r=(r<<1)^((r>>>9)*0x537);var bt=((d<<10)|r)^0x5412;
+  function g(n){return((bt>>>n)&1)!=0}
+  for(var t=0;t<=5;t++)set(8,t,g(t));set(8,7,g(6));set(8,8,g(7));set(7,8,g(8));for(t=9;t<15;t++)set(14-t,8,g(t));
+  for(t=0;t<8;t++)set(N-1-t,8,g(t));for(t=8;t<15;t++)set(8,N-15+t,g(t));set(8,N-8,true)}
+ fmt(0);
+ if(ver>=7){var r2=ver;for(i=0;i<12;i++)r2=(r2<<1)^((r2>>>11)*0x1F25);var vb=(ver<<12)|r2;
+  for(i=0;i<18;i++){var bt2=((vb>>>i)&1)!=0,a=N-11+i%3,b2=Math.floor(i/3);set(a,b2,bt2);set(b2,a,bt2)}}
+ i=0;for(var right=N-1;right>=1;right-=2){if(right==6)right=5;
+  for(var vert=0;vert<N;vert++)for(j=0;j<2;j++){var x=right-j,up=((right+1)&2)==0,y=up?N-1-vert:vert;
+   if(!F[y][x]&&i<cw.length*8){M[y][x]=((cw[i>>>3]>>>(7-(i&7)))&1)!=0;i++}}}
+ function mask(m){for(var y=0;y<N;y++)for(var x=0;x<N;x++){if(F[y][x])continue;var v;
+  switch(m){case 0:v=(x+y)%2==0;break;case 1:v=y%2==0;break;case 2:v=x%3==0;break;case 3:v=(x+y)%3==0;break;
+   case 4:v=(Math.floor(x/3)+Math.floor(y/2))%2==0;break;case 5:v=x*y%2+x*y%3==0;break;case 6:v=(x*y%2+x*y%3)%2==0;break;default:v=((x+y)%2+x*y%3)%2==0}
+  if(v)M[y][x]=!M[y][x]}}
+ function pen(){var s=0,dark=0,x,y,run,c;
+  for(y=0;y<N;y++){run=1;for(x=1;x<=N;x++){if(x<N&&M[y][x]==M[y][x-1])run++;else{if(run>=5)s+=run-2;run=1}}}
+  for(x=0;x<N;x++){run=1;for(y=1;y<=N;y++){if(y<N&&M[y][x]==M[y-1][x])run++;else{if(run>=5)s+=run-2;run=1}}}
+  for(y=0;y<N-1;y++)for(x=0;x<N-1;x++){c=M[y][x];if(c==M[y][x+1]&&c==M[y+1][x]&&c==M[y+1][x+1])s+=3}
+  var pt=[1,0,1,1,1,0,1];
+  function chk(get){for(var a=0;a<N;a++)for(var b=0;b+6<N;b++){var ok=true;for(var t=0;t<7;t++)if((get(a,b+t)?1:0)!=pt[t]){ok=false;break}
+   if(!ok)continue;var w1=true,w2=true;for(t=1;t<=4;t++){if(b-t>=0&&get(a,b-t))w1=false;if(b+6+t<N&&get(a,b+6+t))w2=false}
+   if(w1||w2)s+=40}}
+  chk(function(a,b){return M[a][b]});chk(function(a,b){return M[b][a]});
+  for(y=0;y<N;y++)for(x=0;x<N;x++)if(M[y][x])dark++;
+  s+=Math.floor(Math.abs(dark*20-N*N*10)/(N*N))*10;return s}
+ var best=0,bp=1e9;
+ for(var m=0;m<8;m++){mask(m);fmt(m);var pp=pen();if(pp<bp){bp=pp;best=m}mask(m)}
+ mask(best);fmt(best);return M}
+function qrDraw(cv,text,sc){var M=qrMake(text);if(!M)return false;var N=M.length,q=4;cv.width=cv.height=(N+q*2)*sc;
+ var g=cv.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,cv.width,cv.height);g.fillStyle='#000';
+ for(var y=0;y<N;y++)for(var x=0;x<N;x++)if(M[y][x])g.fillRect((x+q)*sc,(y+q)*sc,sc,sc);return true}
+
+var QRC={base:''};
+function qrShow(){var l=QRC.base+$('qrf').value;$('qrl').value=l;if(!qrDraw($('qrc'),l,8))toast('لینک برای QR زیادی بلند است')}
+function qrOpen(u,base){QRC.base=base;$('qrt').textContent='QR اشتراک: '+u.name;$('qrf').value='';$('qrm').hidden=false;qrShow()}
+$('qrf').onchange=qrShow;$('qrx').onclick=function(){$('qrm').hidden=true};$('qrm').onclick=function(e){if(e.target===this)this.hidden=true};
+$('qrcp').onclick=function(){copy($('qrl').value)};
+$('qrdl').onclick=function(){var a=document.createElement('a');a.href=$('qrc').toDataURL('image/png');a.download='sub-qr.png';a.click()};
+
+/* anti-filter tab */
+var CFS={},PR={},HM=[],AP={},POOL=[];
+function probeHost(h){return new Promise(function(res){var c=new AbortController(),t0=performance.now(),tm=setTimeout(function(){c.abort()},6000);
+ fetch('https://'+h+'/?'+Date.now(),{mode:'no-cors',cache:'no-store',signal:c.signal}).then(function(){clearTimeout(tm);res(Math.round(performance.now()-t0))},function(){clearTimeout(tm);res(-1)})})}
+function renderAp(){var cf=CFS||{},a=AP||{};
+ $('apst').textContent=!cf.connected?'نیازمند اتصال':a.enabled?'فعال':'خاموش';$('apst').className='b '+(!cf.connected?'ex':a.enabled?'ok':'off');
+ if(document.activeElement!==$('apn'))$('apn').value=a.target||3;$('apen').checked=!!a.enabled;$('apsave').disabled=$('aprun').disabled=!cf.connected;
+ var kind={pages:'Cloudflare Pages',workers:'Cloudflare Workers',custom:'دامنه‌ی شخصی'}[cf.detected]||'',md=cf.mode==='worker'?'اتصال مستقیم داخلی':cf.mode==='proxy'?'پروکسی روی '+(cf.mainHost||''):'';
+ var st=$('apsteps');st.textContent='';
+ [['نوع پنل (تشخیص خودکار): '+kind,true],['اتصال به Cloudflare'+(cf.connected?' (حالت: '+md+')':': فقط یک بار توکن لازم است'),!!cf.connected],['ساخت و جایگزینی خودکار هاست‌ها'+(a.enabled?' (امروز '+(a.made||0).toLocaleString('fa-IR')+' از '+(a.max||0).toLocaleString('fa-IR')+' ساخت مجاز)':': خاموش'),!!(cf.connected&&a.enabled)]].forEach(function(x){st.append(el('li',{textContent:(x[1]?'✓ ':'○ ')+x[0]}))});
+ var lg=$('aplog');lg.textContent='';(a.log||[]).forEach(function(x){lg.append(el('li',{textContent:new Date(x.t).toLocaleString('fa-IR')+' — '+x.m}))});
+ if(a.errAt&&cf.connected)lg.prepend(el('li',{textContent:'⚠ آخرین اجرا خطا داشت؛ تا چند ساعت دوباره تلاش نمی‌کند مگر «بررسی و اجرا همین الان» را بزنی'}))}
+function renderNet(){var cf=CFS||{};renderAp();
+ $('cfst').textContent=cf.connected?'متصل':'متصل نیست';$('cfst').className='b '+(cf.connected?'ok':'off');
+ $('cfform').hidden=!!cf.connected;$('cfdc').hidden=!cf.connected;$('mnew').disabled=!cf.connected;$('mnew').title=cf.connected?'':'اول به Cloudflare وصل شو';
+ var box=$('mlist');box.textContent='';
+ var all=[{host:location.host,self:true}].concat((S&&S.mirrors)||[]);
+ all.forEach(function(m){var p=PR[m.host],st=p===undefined?chip('تست نشده','off'):p<0?chip('بسته / ناپایدار','no'):chip(p+' ms','ok');
+  var acts=el('div',{className:'row'});
+  if(!m.self){
+   var tg=el('button',{type:'button',textContent:m.enabled===false?'فعال‌سازی':'غیرفعال‌کردن'});tg.onclick=function(){api('POST','/mirrors/toggle',{host:m.host,enabled:m.enabled===false}).then(load)};acts.append(tg);
+   if(m.script&&cf.connected){var rp=el('button',{type:'button',textContent:'جایگزینی با هاست جدید'});rp.onclick=function(){if(!confirm('یک هاست جدید ساخته و این یکی حذف شود؟'))return;rp.disabled=true;msg('nmsg','در حال ساخت…');
+    api('POST','/mirrors/create').then(function(r){if(r.s!==200){msg('nmsg',r.j.error||'خطا');rp.disabled=false;return}api('POST','/mirrors/remove',{host:m.host}).then(function(){delete PR[m.host];msg('nmsg','هاست جدید: '+r.j.host,true);load()})})};acts.append(rp)}
+   var dl=el('button',{type:'button',className:'d',textContent:'حذف'});dl.onclick=function(){if(!confirm('این هاست حذف شود؟'))return;api('POST','/mirrors/remove',{host:m.host}).then(function(r){delete PR[m.host];msg('nmsg',r.j.warning||'',!r.j.warning);load()})};acts.append(dl)}
+  box.append(el('div',{className:'mr'},[el('div',{className:'uname'},[el('span',{className:'ltr',textContent:m.host}),m.self?chip('هاست فعلی','off'):chip(m.enabled===false?'غیرفعال':'فعال',m.enabled===false?'ex':'ok'),st]),acts]))});
+ var pb=$('ippool');pb.textContent='';
+ if(!POOL.length)pb.append(el('p',{className:'hint',textContent:'هنوز آی‌پی‌ای گزارش نشده. با باز شدن صفحه‌ی اشتراک توسط کاربران (بدون فیلترشکن) خودکار پر می‌شود.'}));
+ POOL.forEach(function(a){pb.append(el('div',{className:'mr'},[chip(a.name,'off'),el('span',{className:'ltr',textContent:a.ips.map(function(x){return x.ip+'  '+x.ms+'ms'}).join('   ')})]))});
+ var hb=$('hmap');hb.textContent='';
+ if(!HM.length)hb.append(el('p',{className:'hint',textContent:'هنوز گزارشی نرسیده. «تست دسترسی» را بزن یا از کاربرها بخواه صفحه‌ی اشتراکشان را (بدون فیلترشکن) باز کنند.'}));
+ HM.forEach(function(a){var kids=[el('div',{className:'uname'},[chip(a.name,'off')])],row=el('div',{className:'row'});
+  Object.keys(a.hosts).forEach(function(h){var e=a.hosts[h],bad=e.bad>=2&&e.bad>e.ok*2;row.append(chip(h.split('.')[0].slice(0,12)+'  ✓'+e.ok+' ✗'+e.bad,bad?'no':e.ok?'ok':'ex'))});
+  hb.append(el('div',{className:'mr'},[kids[0],row]))})}
+$('mtest').onclick=function(){var b=this;b.disabled=true;var hs=[location.host].concat(((S&&S.mirrors)||[]).map(function(m){return m.host}));
+ Promise.all(hs.map(function(h){return probeHost(h).then(function(ms){PR[h]=ms})})).then(function(){b.disabled=false;renderNet();
+  api('POST','/mirrors/report',{r:hs.map(function(h){return{h:h,ok:PR[h]>=0}})}).then(function(){api('GET','/state').then(function(r){if(r.s===200){HM=r.j.health||[];renderNet()}})})})};
+$('mnew').onclick=function(){var b=this;b.disabled=true;msg('nmsg','در حال ساخت هاست جدید…');
+ api('POST','/mirrors/create').then(function(r){b.disabled=false;if(r.s===200){msg('nmsg','ساخته شد: '+r.j.host,true);load()}else msg('nmsg',r.j.error||'خطا')})};
+$('madd').onclick=function(){api('POST','/mirrors/add',{host:$('mh').value}).then(function(r){if(r.s===200){$('mh').value='';msg('nmsg','اضافه شد',true);load()}else msg('nmsg',r.j.error||'خطا')})};
+$('cfgo').onclick=function(){var b=this;b.disabled=true;msg('cfmsg','در حال تشخیص و اتصال…');api('POST','/cf/connect',{token:$('cftoken').value,main:$('cfmain').value}).then(function(r){b.disabled=false;
+ if(r.s===200){$('cftoken').value='';msg('cfmsg','متصل شد'+(r.j.mode==='worker'?' (حالت Worker)':' (حالت پروکسی، مناسب Pages)'),true);load();$('cfck').click()}else msg('cfmsg',r.j.error||'خطا')})};
+$('apsave').onclick=function(){api('POST','/autopilot/save',{enabled:$('apen').checked,target:$('apn').value}).then(function(r){if(r.s===200){msg('apmsg','ذخیره شد',true);if($('apen').checked)$('aprun').click();else load()}else msg('apmsg',r.j.error||'خطا')})};
+$('aprun').onclick=function(){var b=this;b.disabled=true;msg('apmsg','در حال بررسی…');api('POST','/autopilot/run').then(function(r){b.disabled=false;if(r.s===200){AP=r.j.autopilot||AP;msg('apmsg','انجام شد',true);load()}else msg('apmsg',r.j.error||'خطا')})};
+$('cfck').onclick=function(){api('POST','/cf/check').then(function(r){var ul=$('cfchecks');ul.textContent='';if(r.s!==200){msg('cfmsg',r.j.error||'خطا');return}
+ r.j.checks.forEach(function(c){ul.append(el('li',{textContent:(c.ok?'✓ ':'✗ ')+c.label+(c.ok?'':' — '+c.error)}))})})};
+$('cfdis').onclick=function(){if(!confirm('اتصال به Cloudflare قطع شود؟ (هاست‌های ساخته‌شده می‌مانند)'))return;api('POST','/cf/disconnect').then(function(){$('cfchecks').textContent='';load()})};
+$('cflink').href='https://dash.cloudflare.com/profile/api-tokens?permissionGroupKeys='+encodeURIComponent(JSON.stringify([{key:'workers_scripts',type:'edit'},{key:'account_settings',type:'read'}]))+'&name=Aminium%20Panel&accountId=*&zoneId=all';
+/* port chips + clean-IP scanner */
+var STD_PORTS=[443,2053,2083,2087,2096,8443],CF_RANGES=['104.16.0.0/13','104.24.0.0/14','172.64.0.0/13','162.159.0.0/16','188.114.96.0/20','141.101.64.0/18','108.162.192.0/18','190.93.240.0/20','198.41.128.0/17','173.245.48.0/20'],ISP_FA={MCI:'همراه اول',Irancell:'ایرانسل',TCI:'مخابرات'};
+function portList(v){return String(v).split(/[\s,]+/).filter(Boolean)}
+function portChips(input){var w=el('div',{className:'pc'}),bs=[];
+ function sync(){var cur=portList(input.value);bs.forEach(function(b){b.className=cur.indexOf(b.textContent)>=0?'p':''})}
+ STD_PORTS.forEach(function(p){var b=el('button',{type:'button',textContent:String(p)});b.onclick=function(){var cur=portList(input.value),i=cur.indexOf(String(p));if(i>=0)cur.splice(i,1);else cur.push(String(p));input.value=cur.join(',');sync()};bs.push(b);w.append(b)});
+ input.addEventListener('input',sync);w._sync=sync;sync();return w}
+function rndIp(c){var a=c.split('/'),o=a[0].split('.').map(Number),base=((o[0]<<24)|(o[1]<<16)|(o[2]<<8)|o[3])>>>0,size=Math.pow(2,32-(+a[1])),n=(base+1+Math.floor(Math.random()*(size-2)))>>>0;return [n>>>24,(n>>>16)&255,(n>>>8)&255,n&255].join('.')}
+function probe(ip,port,ms){return new Promise(function(res){var c=new AbortController(),t0=performance.now(),tm=setTimeout(function(){c.abort()},ms);
+ function done(ok){clearTimeout(tm);res(ok?Math.round(performance.now()-t0):-1)}
+ fetch('https://'+ip+':'+port+'/cdn-cgi/trace',{mode:'no-cors',cache:'no-store',credentials:'omit',signal:c.signal}).then(function(){done(true)},function(e){done(!(e&&e.name==='AbortError'))})})}
+function scanBox(ta,po,after){var box=el('div',{className:'scan'}),go=el('button',{type:'button',className:'p',textContent:'پیدا کن و ۵ تای برتر را اضافه کن'}),prog=el('div',{className:'mute'}),out=el('pre'),run=false,found=[];
+ out.hidden=true;
+ function show(){found.sort(function(a,b){return a.ms-b.ms});out.hidden=!found.length;out.textContent=found.slice(0,10).map(function(f){return f.ip+'   '+f.ms+'ms'}).join('\n')}
+ go.onclick=function(){if(run)return;run=true;found=[];show();go.disabled=true;
+  var port=Number(portList(po.value)[0])||443,ms=2500,seen={},ips=[];
+  while(ips.length<80){var ip=rndIp(CF_RANGES[Math.floor(Math.random()*CF_RANGES.length)]);if(!seen[ip]){seen[ip]=1;ips.push(ip)}}
+  var i=0,done=0;
+  function three(ip){return probe(ip,port,ms).then(function(a){return probe(ip,port,ms).then(function(b){return probe(ip,port,ms).then(function(c){var ok=[a,b,c].filter(function(x){return x>=0});return ok.length>=2?Math.round(ok.reduce(function(x,y){return x+y},0)/ok.length):-1})})})}
+  function worker(){if(i>=ips.length)return Promise.resolve();var ip=ips[i++];return three(ip).then(function(m){done++;if(m>=0){found.push({ip:ip,ms:m});show()}prog.textContent='در حال جستجو… '+done+' از '+ips.length+' · '+found.length+' آی‌پی پیدا شد';return worker()})}
+  var ws=[];for(var k=0;k<8;k++)ws.push(worker());
+  Promise.all(ws).then(function(){run=false;go.disabled=false;
+   if(!found.length){prog.textContent='چیزی پیدا نشد. دوباره بزن یا اینترنت/پورت را عوض کن.';return}
+   var cur=ta.value.split(/[\s,]+/).filter(Boolean);found.slice(0,5).forEach(function(f){if(cur.indexOf(f.ip)<0)cur.push(f.ip)});ta.value=cur.join('\n');
+   prog.textContent='۵ آی‌پی برتر اضافه شد. در حال ذخیره…';if(after)after()})};
+ box.append(go,prog,out);return box}
+/* operators */
+function inp(v){return el('input',{value:v==null?'':v,className:'l'})}
+function lab(t,c){return el('label',{textContent:t},[c])}
+function ispRow(p){var d=el('div',{className:'card'}),f=p.fragment||{},n=inp(p.name),a=inp((p.asns||[]).join(',')),po=inp((p.ports||[]).join(',')),fl=inp(f.length),fi=inp(f.interval),ta=el('textarea',{value:(p.cleanAddrs||[]).join('\n')}),del=el('button',{type:'button',className:'d',textContent:'حذف این اپراتور'});
+ del.onclick=function(){d.remove()};
+ var head=el('div',{className:'ihead'},[el('h3',{textContent:ISP_FA[p.name]||p.name||'اپراتور جدید'}),el('span',{className:'tag',textContent:p.name?(p.asns||[]).map(function(x){return 'AS'+x}).join(' '):''})]);
+ var pl=lab('پورت‌ها (خالی = تنظیم کلی)',po);pl.append(portChips(po));
+ var adv=el('details',{className:'adv2'},[el('summary',{textContent:'پیشرفته: نام، ASN، فرگمنت'}),el('div',{className:'grid gap'},[lab('نام انگلیسی',n),lab('ASN ها (با کاما)',a),lab('Fragment length',fl),lab('Fragment interval',fi)]),el('div',{className:'gap'},[del])]);
+ adv.open=!p.name;
+ d.append(head,pl,el('div',{className:'gap'},[lab('آی‌پی‌های تمیز این اپراتور (خالی = تنظیم کلی)',ta)]),scanBox(ta,po,function(){$('ispSave').click()}),adv);
+ d._get=function(){return{name:n.value,asns:a.value,ports:po.value,cleanAddrs:ta.value,fragment:{length:fl.value,interval:fi.value}}};return d}
+function renderIsp(){var l=$('ispList');l.textContent='';(S.ispProfiles||[]).forEach(function(p){l.append(ispRow(p))})}
+$('ispAdd').onclick=function(){$('ispList').append(ispRow({name:'',asns:[],cleanAddrs:[],ports:[]}))};
+$('ispSave').onclick=function(){var arr=[].slice.call($('ispList').children).map(function(d){return d._get()});api('POST','/settings',{ispProfiles:arr}).then(function(r){if(r.s===200){msg('imsg','ذخیره شد',true);load()}else msg('imsg',r.j.error)})};
+/* reports */
+function loadReports(){
+ api('GET','/history').then(function(r){var days=r.j.days||[],max=1,W=560,H=130,svg=document.createElementNS('http://www.w3.org/2000/svg','svg');days.forEach(function(d){max=Math.max(max,d.up+d.down)});
+  svg.setAttribute('viewBox','0 0 '+W+' '+(H+18));svg.setAttribute('class','chart');var bw=W/Math.max(1,days.length);
+  days.forEach(function(d,i){var h=(d.up+d.down)*H/max,rect=document.createElementNS('http://www.w3.org/2000/svg','rect'),t=document.createElementNS('http://www.w3.org/2000/svg','title'),x=document.createElementNS('http://www.w3.org/2000/svg','text');
+   rect.setAttribute('x',i*bw+3);rect.setAttribute('y',H-h);rect.setAttribute('width',bw-6);rect.setAttribute('height',h);rect.setAttribute('class','bu');t.textContent=d.day+' · '+sz(d.up+d.down);rect.append(t);
+   x.setAttribute('x',i*bw+bw/2);x.setAttribute('y',H+13);x.setAttribute('text-anchor','middle');x.setAttribute('class','ax');x.textContent=d.day.slice(8);svg.append(rect,x)});
+  $('chart').textContent='';$('chart').append(svg);$('chartnote').textContent=r.j.db?'مجموع مصرف روزانه (UTC)':'برای نمودار، D1 را متصل کن.'});
+ api('GET','/audit').then(function(r){var tb=$('at');tb.textContent='';(r.j.items||[]).forEach(function(a){tb.append(el('tr',{},[el('td',{className:'ltr',textContent:new Date(a.t).toLocaleString('fa-IR')}),el('td',{textContent:a.who}),el('td',{className:'ltr',textContent:a.action}),el('td',{textContent:a.detail})]))});
+  if(!(r.j.items||[]).length)tb.append(el('tr',{},[el('td',{colSpan:4,textContent:'هنوز رویدادی ثبت نشده.'})]))});
+ api('GET','/telegram/status').then(function(r){$('tgst').textContent=r.j.configured?('ربات تنظیم شده؛ مدیرها: '+r.j.admins):'برای فعال‌سازی، متغیرهای TG_TOKEN، TG_SECRET و TG_ADMINS را در Worker بگذار.'});
+ $('bk').href=API+'/backup'}
+$('tgbtn').onclick=function(){api('POST','/telegram/webhook',{}).then(function(r){msg('tmsg',r.j.ok?'webhook ثبت شد':(r.j.error||r.j.description||'ناموفق'),r.j.ok)})};
+$('rbtn').onclick=function(){var f=$('rf').files[0];if(!f){msg('rmsg','فایل را انتخاب کن');return}if(!confirm('کاربران و تنظیمات فعلی با فایل جایگزین می‌شوند. ادامه؟'))return;
+ var rd=new FileReader();rd.onload=function(){var b;try{b=JSON.parse(rd.result)}catch(e){msg('rmsg','فایل JSON نیست');return}api('POST','/restore',b).then(function(r){if(r.s===200){msg('rmsg',r.j.users+' کاربر بازیابی شد',true);load()}else msg('rmsg',r.j.error)})};rd.readAsText(f)};
+/* status tab: quota + ping */
+function qbar(label,v,max){var i=el('i'),p=max?Math.min(100,v/max*100):0;i.style.width=p+'%';if(p>85)i.style.background='#ef4444';else if(p>60)i.style.background='#f59e0b';
+ return el('div',{className:'mb'},[el('div',{className:'ihead'},[el('span',{textContent:label}),el('b',{className:'ltr',textContent:v.toLocaleString('en-US')+(max?' / '+max.toLocaleString('en-US'):'')})]),max?el('div',{className:'bar'},[i]):el('span')])}
+function loadQuota(){var box=$('qbox');box.textContent='در حال دریافت…';api('GET','/quota').then(function(r){var q=r.j||{};box.textContent='';
+ if(!q.configured){box.append(el('p',{className:'note',textContent:'اول در تب «ضدفیلتر» توکن Cloudflare را وصل کن.'}));return}
+ if(q.error){box.append(el('p',{className:'note',textContent:q.error}));return}
+ box.append(qbar('امروز (UTC)',q.today,q.limit),qbar('۳۰ روز گذشته',q.month,0),el('p',{className:'hint ltr',textContent:'Workers: '+q.workers.toLocaleString('en-US')+'  ·  Pages Functions: '+q.pages.toLocaleString('en-US')}))})}
+function runPing(){var b=$('pgo'),t=[],n=0;b.disabled=true;$('pst').textContent='';
+ function fin(){t.shift();var mn=Math.min.apply(null,t),mx=Math.max.apply(null,t),av=t.reduce(function(x,y){return x+y},0)/t.length;
+  $('pin').textContent=Math.round(av)+' ms';$('pind').textContent='min '+Math.round(mn)+' · max '+Math.round(mx)+' · jitter '+Math.round(mx-mn);$('pst').textContent='تست خروجی از Cloudflare…';
+  api('GET','/ping-out').then(function(r){var tb=$('pout');tb.textContent='';(r.j.results||[]).forEach(function(x){tb.append(el('tr',{},[el('td',{textContent:x.name}),el('td',{className:'ltr',textContent:x.ok?x.ms+' ms':'timeout'})]))});$('pst').textContent='';b.disabled=false})}
+ function step(){if(n>=9){fin();return}n++;$('pst').textContent='نمونه '+n+' از ۹';var a=performance.now();api('GET','/ping').then(function(r){t.push(performance.now()-a);if(r.j&&r.j.colo)$('pcolo').textContent='دیتاسنتر Cloudflare: '+r.j.colo+(r.j.country?' · '+r.j.country:'');step()})}
+ step()}
+$('qgo').onclick=loadQuota;$('pgo').onclick=runPing;
+/* auth + forms */
+$('lbtn').onclick=function(){api('POST','/login',{password:$('pw').value}).then(function(r){if(r.s===200)load();else msg('lmsg',r.j.error)})};
+$('pw').onkeydown=function(e){if(e.key==='Enter')$('lbtn').click()};
+$('logout').onclick=function(){api('POST','/logout',{}).then(load)};
+$('uadd').onclick=function(){api('POST','/users',{name:$('un').value,days:$('ud').value,limitGB:$('ul').value}).then(function(r){if(r.s===200){$('un').value='';msg('umsg','');load()}else msg('umsg',r.j.error)})};
+$('badd').onclick=function(){api('POST','/users/bulk',{prefix:$('bp').value,count:$('bc').value,days:$('ud').value,limitGB:$('ul').value}).then(function(r){if(r.s===200){msg('umsg',r.j.created+' کاربر ساخته شد',true);$('bout').hidden=false;$('bout').value=r.j.users.map(function(u){return u.name+'\t'+u.link}).join('\n');load()}else msg('umsg',r.j.error)})};
+$('ssave').onclick=function(){api('POST','/settings',{proxyRegions:picked(),wsPath:$('s_wsPath').value,remark:$('s_remark').value,ports:$('s_ports').value,maxLinks:$('s_maxLinks').value,fingerprint:$('s_fingerprint').value,alpn:$('s_alpn').value,dohUrl:$('s_dohUrl').value,decoyUrl:$('s_decoyUrl').value,blockedPorts:$('s_blockedPorts').value,maxConnPerUser:$('s_maxConnPerUser').value,pathMode:$('s_pathMode').value,cleanAddrs:$('s_cleanAddrs').value,proxyIPs:$('s_proxyIPs').value,protocols:{vless:$('s_vless').checked,trojan:$('s_trojan').checked},bypassIran:$('s_bypassIran').checked,ipRotateMin:$('s_ipRotateMin').value,customSni:$('s_customSni').value,plainWs:{enabled:$('s_plainWs').checked,ports:$('s_plainPorts').value},fragment:{enabled:$('f_enabled').checked,length:$('f_length').value,interval:$('f_interval').value,packets:$('f_packets').value}}).then(function(r){if(r.s===200){msg('smsg','ذخیره شد',true);load()}else msg('smsg',r.j.error)})};
+load();
+</script></body></html>
