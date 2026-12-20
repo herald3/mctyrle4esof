@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Aminium</title>
-<style nonce="88Ht2ZjXCRemyzdArSHUyw==">
+<style nonce="Vc420uT3hTbD8cwp4sJ2UQ==">
 :root{--bg:#f1f4f8;--sf:#fff;--sf2:#f7f9fb;--ink:#12203a;--mute:#5d6a7d;--line:#dce2ea;--tq:#0b7f72;--onp:#fff;--tq2:#e1f3f0;--bad:#b3261e;--bad2:#fbe8e6;--warn:#8f5600;--warn2:#fcf0da;--r:14px}
 @media(prefers-color-scheme:dark){:root{--bg:#0d1526;--sf:#152038;--sf2:#1a2744;--ink:#e8edf6;--mute:#9aa8bf;--line:#26345a;--tq:#37c9b5;--onp:#06231f;--tq2:#12342f;--bad:#ff8f84;--bad2:#3b1f1d;--warn:#f0b24c;--warn2:#3a2d12}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.8 Vazirmatn,'Segoe UI',Tahoma,sans-serif;padding-bottom:90px}
@@ -184,7 +184,7 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--n1);box-sha
 <div class="card"><h2>گزارش فعالیت</h2><div class="tw"><table><thead><tr><th>زمان</th><th>منبع</th><th>عملیات</th><th>جزئیات</th></tr></thead><tbody id="at"></tbody></table></div></div>
 </section>
 </div></main><div id="qrm" hidden><div class="qrb"><h3 id="qrt"></h3><label>نوع لینک<select id="qrf"><option value="">اشتراک عمومی (v2ray / base64)</option><option value="?format=clash">Clash</option><option value="?format=singbox">sing-box</option><option value="?format=xray">xray + فرگمنت</option></select></label><canvas id="qrc" width="300" height="300"></canvas><input id="qrl" class="l" readonly><div class="row"><button class="p" id="qrcp">کپی لینک</button><button id="qrdl">دانلود PNG</button><button id="qrx">بستن</button></div></div></div><div id="toast" role="status"></div>
-<script nonce="88Ht2ZjXCRemyzdArSHUyw==">
+<script nonce="Vc420uT3hTbD8cwp4sJ2UQ==">
 var API='/mbln3g9w6i/api',$=function(i){return document.getElementById(i)},S=null,U=[],PG=0,PS=25,Q='',CUR='';
 function api(m,p,b){return fetch(API+p,{method:m,headers:{'content-type':'application/json'},body:b?JSON.stringify(b):undefined}).then(function(r){return r.json().then(function(j){return{s:r.status,j:j}})})}
 function el(t,a,k){var e=document.createElement(t);for(var x in (a||{}))e[x]=a[x];(k||[]).forEach(function(c){e.append(c)});return e}
